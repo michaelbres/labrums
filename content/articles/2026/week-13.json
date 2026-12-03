@@ -1,0 +1,19 @@
+{
+  "week": 13,
+  "articles": [
+    {
+      "key": "2026:preview:13:all",
+      "headline": "Week 13: A 52-48 Coin Carries Colin's Entire Season",
+      "dek": "Five games, one with real leverage: Patrick (3-9) vs. Colin (5-7)",
+      "body": [
+        "Before the narrative, the numbers. Week 13 has five games, and the model flags exactly one for attention: Patrick (3-9, 132.4 points per game) against Colin (5-7, 136.6). Colin leads the season series 1-0 (a sample of one). The stakes are lopsided: Patrick sits at 0% playoff odds, Colin at 36%, and this single result swings 34 points of playoff probability. The model makes Colin the favorite at 52% to Patrick's 48%, which is a coin with a slight dent in it, and both teams score erratically. “Colin has me 0-1 this year. A person can only be owned for so long,” Patrick said, uncited. Colin's reply, flagged for follow-up: “I've beaten Patrick this year and I plan on doing it again.”",
+        "Michael (9-3, 160.8) meets Tom (9-3, 183.6) for the first time, so the series sample is zero. Both are at 100% whatever happens (swing: 0). Tom is the favorite, 66% to 34%, though his weekly scores are the more volatile of the two. “1st versus 3rd. That's not a matchup, that's a field trip for Michael,” Tom told the thread.",
+        "Bowie (8-4, 158.2) trails Steven (9-3, 167.0) 0-1 in the series and 41% to 59% in the model; Steven's week-to-week spread is the wider one. “I've got a lot of notes on how Steven did it,” Bowie said, with no controls.",
+        "Adam (6-6, 133.0) holds a 1-0 series lead over Nick (2-10, 115.2) and a 63% to 37% edge, with 64% playoff odds on the line. Adam's summary: “It's not a rivalry when one side keeps winning, it's a subscription.”",
+        "Jimmy (8-4, 144.1) is 1-0 against Cian (1-11, 107.5) and a 75% favorite to Cian's 25%. Cian, without data: “This one is personal.”",
+        "The caveat of this desk (the sample is small, and it applies here): Tom's schedule has been soft.",
+        "The model will be revised as the season is."
+      ]
+    }
+  ]
+}
