@@ -1,0 +1,43 @@
+{
+  "week": 2,
+  "articles": [
+    {
+      "key": "2026:feud:2:7-9",
+      "headline": "In re Steven v. Nick: the 4 a.m. docket",
+      "dek": "Steven vs. Nick",
+      "body": [
+        "The court will come to order. Before it is the matter of Steven v. Nick, a dispute with no prior rivalry on file and, as of this week, a good deal of evidence.",
+        "The profiles are entered first. Steven, by his own filing, sets his lineup at 4 a.m. with Daft Punk on. Nick makes the trade everyone in the group chat begged him not to make. The court finds one of these habits odd and the other actionable, and declines to say which.",
+        "Exhibit A is the Week 2 scoreboard: Steven 179.28, Nick 114.95, a margin of 64.33 points. Counsel for Nick moved to have the exhibit described as close. The motion is denied; the record supports the word blowout and no gentler one. Objection noted and overruled.",
+        "Both parties were heard. Steven, taking the stand, argued that the standings already say everything he would, and that he sees no reason to repeat them slowly. Nick, on cross, declined to plead and asked only that the matter be reheard on a Sunday, on the field, where he believes the testimony will go differently.",
+        "No settlement has been proposed, and the court does not expect one. The 4 a.m. filings may continue.",
+        "So ordered."
+      ]
+    },
+    {
+      "key": "2026:column:2:4-7",
+      "headline": "SUNDAY DISH: Steven and Bowie, matching records, mismatched receipts",
+      "dek": "Through Week 2: Steven (1-1, 4th) vs. Bowie (1-1, 6th) · head to head: no meeting yet",
+      "body": [
+        "Well, well, well. Two owners, one record, and only one of them is enjoying it. Through Week 2, Steven is 1-1 and sitting 4th. Bowie is also 1-1... and sitting 6th. Same outfit, darlings, very different seats.",
+        "Have they met this season? No meeting yet. Which means all of this is being litigated in the group chat, where the jury never sleeps.",
+        "Now the dish. Steven lost by 32.36 and won by 64.33. Bowie won by 42.10 and lost by 48.96. Neither of them does anything quietly, do they? But here is why the seating chart looks the way it does: Steven has 333.80 points for, Bowie has 304.36. The tea is hot and the figures are public record.",
+        "Sources close to the box score say Steven has been telling anyone who will listen that 4th suits him and he has no plans to hand it to somebody in 6th. Bowie, asked about it, denied being bothered at all, and suggested Steven spend less time on the table and more time on the schedule. Bowie, we hear, is on his fourth energy drink before the early games kick off, so do take the calm with a grain of salt.",
+        "Our pick? Steven, on scoring average. Sorry, Bowie.",
+        "Tell no one. Tell everyone."
+      ]
+    },
+    {
+      "key": "2026:analytics:2:all",
+      "headline": "Tom is starting 95% of his points; Jimmy is leaving a roster on the bench",
+      "dek": "Through Week 2 · most efficient lineup: Tom (95%)",
+      "body": [
+        "First, a note on sample size: it is small. Each team has played 2 games through Week 2, which is enough to describe what happened and not nearly enough to say what will (please hold your conclusions loosely).",
+        "With that caveat filed, lineup efficiency, the share of a roster's best possible score that actually made it into the starting lineup, has a clear top and bottom. Tom leads at 95%, Jimmy trails at 76%, and the league as a whole sits at 85%, which puts Tom well above the mean and Jimmy roughly as far below it.",
+        "The same story appears in raw points. Jimmy has left 101.15 points on the bench against his optimal lineups, the most in the league; Tom has left 24.20 points, the fewest. Those are two views of one variable, not two separate findings.",
+        "The largest single-week miss also belongs to Jimmy: in Week 2 he finished 57.85 points short of his best lineup, with Jaylen Waddle (WR) scoring 20.80 points from the bench. One week is an observation, not a trend. I have run the numbers and they are indifferent.",
+        "Sample size: small. Confidence: unearned. Proceed."
+      ]
+    }
+  ]
+}
